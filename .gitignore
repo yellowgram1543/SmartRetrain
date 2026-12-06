@@ -1,0 +1,58 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Data folders: Ignore large raw and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/sample_*.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# Model store: Ignore heavy binary weights and runtime registry state
+models_store/*.joblib
+models_store/registry.json
+models_store/*.tmp.*
+!models_store/.gitkeep
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.lnk
+.vscode/
+.idea/
+
+# Immutable runtime artifacts and registry locks
+models_store/artifacts/
+models_store/candidates/
+models_store/*.lock
+
+# Durable retraining execution journal (runtime state)
+models_store/*.governance.json
+models_store/*.governance.json*.lock
+models_store/.*.tmp
+
+# SmartRetrain Studio runtime state (datasets, artifacts, batches, metadata)
+studio_store/
+
+# Locally generated monitoring batches
+data/custom_batches/
+
+# Secrets, credentials, certificates, and local databases
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.sqlite
+*.sqlite3
+*.db
